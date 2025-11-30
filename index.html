@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Репетитор английского — индивидуально и в группе</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fffefb;
+      --accent:#ff6b6b; /* warm coral */
+      --accent-2:#ffd166; /* sunny yellow */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.7);
+      --shadow: 0 8px 24px rgba(17,24,39,0.08);
+      font-family: 'Inter',system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:#111827;}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:64px;height:64px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 6px 18px rgba(255,107,107,0.18);color:white;font-weight:700;font-size:20px}
+    .logo h1{margin:0;font-size:18px}
+    nav{display:flex;gap:14px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:var(--glass);color:#111827}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:24px;margin-top:18px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.9),#fff);padding:28px;border-radius:18px;box-shadow:var(--shadow)}
+    .headline{font-size:28px;margin:0 0 8px 0;color:#0f172a}
+    .sub{color:var(--muted);margin-bottom:18px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap}
+    .badge{background:linear-gradient(90deg,rgba(255,255,255,0.5),#fff);padding:8px 12px;border-radius:999px;font-weight:600;box-shadow:0 6px 14px rgba(223,121,71,0.06)}
+
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+    .feature{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:12px;background:linear-gradient(180deg,#fff,#fffefc);box-shadow:0 6px 16px rgba(99,102,241,0.03)}
+    .feature svg{flex-shrink:0}
+    .price-box{background:linear-gradient(90deg,#fff7ed,#fff);padding:16px;border-radius:12px;border:1px solid rgba(255,139,92,0.08)}
+
+    /* contact column */
+    .contact{padding:22px;border-radius:16px;background:linear-gradient(180deg,#ffffff,#fff8f5);box-shadow:0 10px 30px rgba(255,107,107,0.08)}
+    .contact h3{margin:0 0 8px 0}
+    .contact p{margin:0 0 12px 0;color:var(--muted)}
+    .contact .contact-info{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+    .chip{padding:10px;border-radius:12px;background:linear-gradient(90deg,#fff,#fff);border:1px solid rgba(0,0,0,0.04)}
+    .form{display:flex;flex-direction:column;gap:10px}
+    .form input,.form textarea{padding:10px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);font-size:14px}
+    .muted-note{font-size:13px;color:var(--muted)}
+
+    /* section blocks */
+    section{margin-top:22px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{padding:18px;border-radius:14px;background:linear-gradient(180deg,#fff,#fffbf9);box-shadow:var(--shadow)}
+    .card h4{margin:0 0 8px 0}
+    .cta{display:inline-block;padding:12px 18px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;font-weight:700;text-decoration:none}
+
+    footer{margin-top:28px;padding:18px;border-radius:12px;background:linear-gradient(90deg,#fff,#fff);display:flex;justify-content:space-between;align-items:center;box-shadow:0 8px 22px rgba(15,23,42,0.04)}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .cards{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">EN</div>
+        <div>
+          <h1>Репетитор по английскому</h1>
+          <div style="font-size:13px;color:var(--muted)">Работаю с учениками начальной и средней школы</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">О занятиях</a>
+        <a href="#prices">Цены</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card">
+        <h2 class="headline">Весёлые и эффективные уроки английского для детей</h2>
+        <p class="sub">Уроки, которые нравятся детям — результат, который радует родителей. Индивидуальные программы, игровая подача и понятные домашние задания.</p>
+
+        <div class="badges">
+          <div class="badge">Адаптировано для 6–15 лет</div>
+          <div class="badge">Прогресс через игры</div>
+          <div class="badge">Онлайн и офлайн</div>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <path d="M12 2l3 6 6 .5-4.5 4 1 6L12 15l-5.5 3.5 1-6L3 8.5 9 8 12 2z" fill="var(--accent)"></path>
+            </svg>
+            <div>
+              <strong>Индивидуальный подход</strong>
+              <div class="muted-note">Программа под уровень и характер ребёнка.</div>
+            </div>
+          </div>
+
+          <div class="feature">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <rect x="3" y="3" width="18" height="18" rx="4" fill="var(--accent-2)"></rect>
+            </svg>
+            <div>
+              <strong>Игровая методика</strong>
+              <div class="muted-note">Карточки, диалоги, песни и мини-проекты.</div>
+            </div>
+          </div>
+
+          <div class="feature">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <circle cx="12" cy="12" r="9" fill="#e6f4ff"></circle>
+            </svg>
+            <div>
+              <strong>Понятная отчетность</strong>
+              <div class="muted-note">Краткий прогресс-отчёт для родителей после каждого месяца.</div>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="price-box">
+              <strong>Гибкий график</strong>
+              <div class="muted-note">Утренние, дневные и вечерние занятия — под ваш распорядок.</div>
+            </div>
+          </div>
+        </div>
+
+        <section id="about">
+          <h3 style="margin-top:18px">Почему родителям стоит выбрать эти занятия?</h3>
+          <p class="muted-note">Я работаю с учениками начальной и средней школы, делаю уклон на разговорную практику и уверенное выполнение школьных заданий. Каждое занятие — эмоционально яркое, с понятными целями и домашней работой, которую ребёнок действительно захочет выполнить.</p>
+
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+            <div class="card"><h4>Сильный старт</h4><div class="muted-note">Укрепляем базовые навыки: чтение, письмо, базовая грамматика.</div></div>
+            <div class="card"><h4>Поддержка в школе</h4><div class="muted-note">Помогаю с домашними заданиями и подготовкой к контрольным.</div></div>
+            <div class="card"><h4>Разговорная практика</h4><div class="muted-note">Короткие диалоги и ролевые игры, чтобы ребёнок заговорил увереннее.</div></div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="contact" id="contacts">
+        <h3>Контакты</h3>
+        <p class="muted-note">Заполните поля, или используйте прямые ссылки — я отвечу в ближайшее время.</p>
+
+        <div class="contact-info">
+          <div class="chip">Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></div>
+          <div class="chip">Email: <a href="mailto:english.tutor@example.com">english.tutor@example.com</a></div>
+          <div class="chip">WhatsApp / Telegram: <a href="https://wa.me/79991234567">Написать</a></div>
+        </div>
+
+        <div class="form">
+          
+          
+          
+          <div class="muted-note">(Форма для удобства: кнопки отправки здесь не предусмотрены — используйте телефон или email выше.)</div>
+        </div>
+
+        <div style="margin-top:14px;padding:12px;border-radius:10px;background:linear-gradient(90deg,#fff8f0,#fff);border:1px dashed rgba(255,139,92,0.14)">
+          <strong>Цены</strong>
+          <div class="muted-note">Индивидуальные занятия от <strong>1500 ₽</strong> за урок. Групповые занятия от <strong>1000 ₽</strong> за ученика.</div>
+        </div>
+
+      </aside>
+    </div>
+
+    <section id="prices">
+      <h3>Форматы занятий</h3>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+        <div class="card" style="flex:1;min-width:220px"><h4>Индивидуально</h4><p class="muted-note">Персональная программа, полный фокус на слабых местах. Цена от 1500 ₽.</p></div>
+        <div class="card" style="flex:1;min-width:220px"><h4>Групповые</h4><p class="muted-note">Небольшие группы (2–6 человек), коммуникативная практика. Цена от 1000 ₽.</p></div>
+        <div class="card" style="flex:1;min-width:220px"><h4>Подготовка к школе</h4><p class="muted-note">Короткие курсы для будущих первоклассников и младших школьников.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Репетитор по английскому</strong>
+        <div class="muted-note">Работаю с учениками начальной и средней школы</div>
+      </div>
+      <div class="muted-note">Тел: <a href="tel:+79991234567">+7 (999) 123-45-67</a> • Email: <a href="mailto:english.tutor@example.com">english.tutor@example.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
